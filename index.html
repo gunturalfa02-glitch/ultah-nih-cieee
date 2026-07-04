@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Alya ❤️</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Musik -->
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Background -->
+    <div class="stars"></div>
+    <div class="hearts"></div>
+
+    <!-- Canvas Firework -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Halaman Awal -->
+    <section id="welcome" class="page active">
+
+        <div class="glass">
+
+            <h3>🎉 Happy Birthday 🎉</h3>
+
+            <h1>Alya Qonitah</h1>
+
+            <p>
+                Hari ini adalah hari yang paling spesial.
+                Ada seseorang yang ingin memberikan sesuatu
+                untukmu ❤️
+            </p>
+
+            <button id="openBtn">
+                💌 Untuk kamu yang berulang tahun silahkan di klik
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Surat -->
+    <section id="letterPage" class="page">
+
+        <div class="paper">
+
+            <h1>💖 Happy Birthday 💖</h1>
+
+            <div id="typingText"></div>
+
+            <button id="nextBtn">
+                Lihat Kejutan Selanjutnya 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Galeri -->
+    <section id="galleryPage" class="page">
+
+        <h1 class="galleryTitle">
+            Kenangan Kita ❤️
+        </h1>
+
+        <div class="slider">
+
+            <img src="foto1.jpg" class="slide active">
+
+            <img src="foto2.jpg" class="slide">
+
+            <img src="foto3.jpg" class="slide">
+
+            <img src="foto4.jpg" class="slide">
+
+        </div>
+
+        <div class="loveText">
+
+            <h2>
+                Love You Sekebon ❤️
+            </h2>
+
+            <p>
+                Semoga kita selalu bersama,
+                tertawa bersama,
+                dan membuat kenangan indah
+                sampai kapan pun.
+            </p>
+
+        </div>
+
+        <button id="endingBtn">
+            🤍 Peluk Virtual 🤍
+        </button>
+
+    </section>
+
+    <!-- Ending -->
+    <section id="endingPage" class="page">
+
+        <div class="endingCard">
+
+            <h1>🎂 Selamat Ulang Tahun Sayyyy ❤️</h1>
+
+            <p>
+
+                Semoga semua doa dan harapanmu
+                dikabulkan Allah.
+
+                <br><br>
+
+                Semoga selalu sehat,
+                bahagia,
+                panjang umur,
+                dan semakin cantik setiap harinya.
+
+                <br><br>
+
+                Terima kasih sudah hadir
+                di hidupku.
+
+                ❤️❤️❤️
+
+            </p>
+
+            <h2>
+                I Love You Forever ❤️
+            </h2>
+
+        </div>
+
+    </section>
+
+    <!-- Confetti -->
+    <div id="confetti"></div>
+
+    <!-- Love Animation -->
+    <div id="loveContainer"></div>
+
+    <!-- Javascript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

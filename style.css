@@ -1,0 +1,461 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff9ecf,#ffc7e8,#bfa8ff);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+    color:#ff69b4;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* ==========================
+   HALAMAN
+========================== */
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:25px;
+}
+
+.page.active{
+    display:flex;
+}
+
+/* ==========================
+   GLASS EFFECT
+========================== */
+
+.glass{
+    width:90%;
+    max-width:650px;
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.2);
+
+    animation:fadeUp 1s;
+}
+
+.glass h1{
+    font-family:'Pacifico',cursive;
+    font-size:55px;
+    color:#ff69b4;
+}
+
+.glass h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.glass p{
+    margin-top:20px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ==========================
+   TOMBOL
+========================== */
+
+button{
+
+    margin-top:35px;
+
+    border:none;
+
+    padding:18px 35px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(45deg,#ff4fa2,#ff79c8);
+
+    transition:.4s;
+
+    box-shadow:
+    0 10px 25px rgba(255,0,128,.4);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+    0 20px 35px rgba(255,0,128,.5);
+
+}
+
+/* ==========================
+   SURAT
+========================== */
+
+.paper{
+
+    width:90%;
+
+    max-width:850px;
+
+    height:82vh;
+
+    overflow:auto;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:#fffdf8;
+
+    color:#444;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+
+    animation:fadeUp 1s;
+
+}
+
+.paper h1{
+
+    text-align:center;
+
+    color:#ff4f96;
+
+    margin-bottom:30px;
+
+    font-family:'Pacifico';
+
+}
+
+#typingText{
+
+    white-space:pre-line;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.galleryTitle{
+
+    font-family:'Pacifico';
+
+    font-size:45px;
+
+    margin-bottom:30px;
+
+}
+
+.slider{
+
+    width:340px;
+
+    height:420px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.3);
+
+}
+
+.slide{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    position:absolute;
+
+    opacity:0;
+
+    transition:1s;
+
+}
+
+.slide.active{
+
+    opacity:1;
+
+}
+
+.loveText{
+
+    margin-top:30px;
+
+    text-align:center;
+
+}
+
+.loveText h2{
+
+    font-family:'Pacifico';
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+   ENDING
+========================== */
+
+.endingCard{
+
+    background:white;
+
+    color:#444;
+
+    width:90%;
+
+    max-width:700px;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.25);
+
+}
+
+.endingCard h1{
+
+    color:#ff4f96;
+
+    margin-bottom:20px;
+
+}
+
+.endingCard p{
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+.endingCard h2{
+
+    margin-top:25px;
+
+    color:#ff4f96;
+
+    font-family:'Pacifico';
+
+}
+
+/* ==========================
+   HEART
+========================== */
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.hearts span{
+
+    position:absolute;
+
+    color:pink;
+
+    animation:heartFloat linear infinite;
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        transform:translateY(100vh);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================
+   STARS
+========================== */
+
+.stars{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:40px 40px;
+
+    opacity:.25;
+
+    animation:twinkle 6s infinite;
+
+}
+
+@keyframes twinkle{
+
+    50%{
+
+        opacity:.55;
+
+    }
+
+}
+
+/* ==========================
+   FIREWORK CANVAS
+========================== */
+
+#fireworks{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+/* ==========================
+   ANIMASI
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.glass h1{
+
+    font-size:40px;
+
+}
+
+.glass h3{
+
+    font-size:24px;
+
+}
+
+.paper{
+
+    height:80vh;
+
+}
+
+.galleryTitle{
+
+    font-size:32px;
+
+}
+
+.slider{
+
+    width:280px;
+
+    height:350px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+}
